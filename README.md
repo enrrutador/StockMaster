@@ -6,10 +6,10 @@ te quedes sin stock.
 
 ## El sistema funcionando
 
-Video demo de 42 segundos recorriendo el panel, el inventario, la búsqueda,
+Video demo de 85 segundos recorriendo el panel, el inventario, la búsqueda,
 el detalle de producto y las ubicaciones, con datos de prueba:
 
-https://github.com/user-attachments/assets/35d7c2dd-d19b-4af3-8728-39f85b0e844b
+https://github.com/user-attachments/assets/1fb6d897-c939-4a54-9f70-945e5370fc92
 
 | Panel | Inventario | Detalle de producto |
 |---|---|---|

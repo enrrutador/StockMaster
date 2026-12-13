@@ -9,7 +9,7 @@ te quedes sin stock.
 Video demo de 85 segundos recorriendo el panel, el inventario, la búsqueda,
 el detalle de producto y las ubicaciones, con datos de prueba:
 
-https://github.com/user-attachments/assets/1fb6d897-c939-4a54-9f70-945e5370fc92
+https://github.com/user-attachments/assets/77dee114-7b28-4820-b5eb-2168fbf06616
 
 | Panel | Inventario | Detalle de producto |
 |---|---|---|

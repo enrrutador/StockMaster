@@ -9,8 +9,7 @@ te quedes sin stock.
 Video demo de 42 segundos recorriendo el panel, el inventario, la búsqueda,
 el detalle de producto y las ubicaciones, con datos de prueba:
 
-<!-- VIDEO: pegar acá, sola en su línea, la URL user-attachments del mp4
-     activos/stockmaster-demo.mp4 adjuntado en un issue «Video demo» -->
+https://github.com/user-attachments/assets/a7da8d23-997a-446e-9f4b-3d21cc5de3d4
 
 | Panel | Inventario | Detalle de producto |
 |---|---|---|

@@ -4,7 +4,23 @@ Inventario para comercios desde el teléfono. Escaneás el código de barras con
 la cámara, sabés cuánto hay y dónde está, y el sistema te avisa antes de que
 te quedes sin stock.
 
-<!-- Prueba visual: video demo y capturas (a incrustar al publicar) -->
+## El sistema funcionando
+
+Video demo de 42 segundos recorriendo el panel, el inventario, la búsqueda,
+el detalle de producto y las ubicaciones, con datos de prueba:
+
+<!-- VIDEO: pegar acá, sola en su línea, la URL user-attachments del mp4
+     activos/stockmaster-demo.mp4 adjuntado en un issue «Video demo» -->
+
+| Panel | Inventario | Detalle de producto |
+|---|---|---|
+| ![Panel con stock total y alertas](activos/panel.jpg) | ![Inventario con cantidades y precios](activos/inventario.jpg) | ![Detalle con ubicación y stock mínimo](activos/detalle.jpg) |
+
+| Búsqueda | Ubicaciones |
+|---|---|
+| ![Búsqueda por nombre o código](activos/busqueda.jpg) | ![Árbol de ubicaciones: salón y depósito](activos/ubicaciones.jpg) |
+
+Capturas de la aplicación real con datos de demostración.
 
 ## Para quién es
 
